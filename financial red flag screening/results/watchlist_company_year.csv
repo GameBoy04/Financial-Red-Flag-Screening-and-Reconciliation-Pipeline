@@ -1,0 +1,250 @@
+rank,ticker,company,fiscal_year,score,flag_earnings_quality,flag_receivables,flag_inventory,flag_distress,flag_reasons,earnings_quality_test,cfo_to_ni,accruals_to_assets,receivables_vs_revenue_growth,inventory_vs_revenue_growth,liabilities_to_assets,leverage_context,liabilities_source,revenue_musd,net_income_musd,operating_cf_musd,assets_musd,liabilities_musd
+1,ASTI,"Ascent Solar Technologies, Inc.",2021,2,1,0,0,1,Cash burn exceeds loss: accruals/assets 0.26 (above 0.05); Distress: liabilities 122% of assets and operating cash flow negative,accruals (loss-making),,0.265,,,1.221,High (above 0.7),reported,0.6,-6.0,-9.4,12.8,15.7
+1,ASTI,"Ascent Solar Technologies, Inc.",2022,1,0,0,0,1,Distress: liabilities 75% of assets and operating cash flow negative,accruals (loss-making),,-0.495,,,0.754,High (above 0.7),reported,1.2,-19.8,-10.5,18.7,14.1
+1,ASTI,"Ascent Solar Technologies, Inc.",2023,1,0,0,0,1,Distress: liabilities 124% of assets and operating cash flow negative,accruals (loss-making),,-1.196,,,1.242,High (above 0.7),reported,0.5,-17.1,-9.5,6.3,7.8
+1,ASTI,"Ascent Solar Technologies, Inc.",2024,0,0,0,0,0,,accruals (loss-making),,-0.099,,,0.527,Normal,reported,0.0,-9.1,-8.4,7.1,3.8
+1,ASTI,"Ascent Solar Technologies, Inc.",2025,0,0,0,0,0,,accruals (loss-making),,-0.147,,,0.473,Normal,reported,0.1,-7.8,-6.9,6.3,3.0
+1,LEDS,SemiLEDs Corp,2021,1,0,0,0,1,Distress: liabilities 75% of assets and operating cash flow negative,accruals (loss-making),,-0.061,,,0.746,High (above 0.7),reported,4.7,-2.9,-1.7,18.2,13.6
+1,LEDS,SemiLEDs Corp,2022,1,0,0,0,1,Distress: liabilities 78% of assets and operating cash flow negative,accruals (loss-making),,-0.077,,,0.782,High (above 0.7),reported,7.1,-2.7,-1.5,16.1,12.6
+1,LEDS,SemiLEDs Corp,2023,1,0,0,0,1,Distress: liabilities 91% of assets and operating cash flow negative,accruals (loss-making),,-0.127,,,0.911,High (above 0.7),reported,6.0,-2.7,-1.0,13.5,12.3
+1,LEDS,SemiLEDs Corp,2024,1,0,0,0,1,Distress: liabilities 80% of assets and operating cash flow negative,accruals (loss-making),,-0.15,,,0.798,High (above 0.7),reported,5.2,-2.0,-0.4,11.1,8.9
+1,LEDS,SemiLEDs Corp,2025,0,0,0,0,0,,accruals (loss-making),,-0.214,,,0.822,High (above 0.7),reported,43.0,-1.1,2.2,15.6,12.8
+3,SHLS,"Shoals Technologies Group, Inc.",2021,2,1,0,0,1,Cash conversion -1.74 (below 0.5); Distress: liabilities 102% of assets and operating cash flow negative,cash conversion (profitable),-1.739,0.015,,,1.018,High (above 0.7),reported,213.2,2.3,-4.1,426.4,433.9
+3,SHLS,"Shoals Technologies Group, Inc.",2022,2,1,0,1,0,Cash conversion 0.31 (below 0.5); Inventory grew 37 points faster than revenue,cash conversion (profitable),0.309,0.148,0.072,0.365,0.494,Normal,reported,326.9,127.6,39.5,594.9,293.9
+3,SHLS,"Shoals Technologies Group, Inc.",2023,1,0,1,0,0,Receivables grew 62 points faster than revenue,cash conversion (profitable),2.3,-0.062,0.623,-0.771,0.354,Normal,reported,488.9,40.0,92.0,844.0,299.0
+3,SHLS,"Shoals Technologies Group, Inc.",2024,0,0,0,0,0,,cash conversion (profitable),3.332,-0.071,-0.087,0.244,0.298,Normal,reported,399.2,24.1,80.4,793.1,236.3
+3,SHLS,"Shoals Technologies Group, Inc.",2025,2,0,1,1,0,Receivables grew 46 points faster than revenue; Inventory grew 41 points faster than revenue,cash conversion (profitable),0.508,0.018,0.457,0.415,0.336,Normal,reported,475.3,33.6,17.1,904.1,304.1
+3,SKYT,"SkyWater Technology, LLC",2021,1,0,0,0,1,Distress: liabilities 77% of assets and operating cash flow negative,accruals (loss-making),,0.019,,,0.773,High (above 0.7),reported,162.8,-50.7,-55.7,263.6,203.7
+3,SKYT,"SkyWater Technology, LLC",2022,1,0,0,0,1,Distress: liabilities 82% of assets and operating cash flow negative,accruals (loss-making),,-0.083,-0.595,-0.542,0.823,High (above 0.7),reported,212.9,-39.6,-14.3,305.8,251.8
+3,SKYT,"SkyWater Technology, LLC",2023,1,0,1,0,0,Receivables grew 101 points faster than revenue,accruals (loss-making),,-0.129,1.006,-0.201,0.808,High (above 0.7),reported,286.7,-30.8,10.1,316.8,256.1
+3,SKYT,"SkyWater Technology, LLC",2024,0,0,0,0,0,,accruals (loss-making),,-0.081,-0.4,-0.246,0.803,High (above 0.7),reported,342.3,-6.8,18.5,311.8,250.3
+3,SKYT,"SkyWater Technology, LLC",2025,4,1,1,1,1,Cash conversion -0.24 (below 0.5); Receivables grew 62 points faster than revenue; Inventory grew 40 points faster than revenue; Distress: liabilities 73% of assets and operating cash flow negative,cash conversion (profitable),-0.244,0.201,0.62,0.401,0.733,High (above 0.7),reported,442.1,118.9,-29.0,733.9,538.1
+5,DVLT,Datavault AI Inc.,2021,0,0,0,0,0,,accruals (loss-making),,-0.016,,,0.155,Normal,reported,6.5,-11.8,-11.5,19.4,3.0
+5,DVLT,Datavault AI Inc.,2022,2,1,0,0,1,Cash burn exceeds loss: accruals/assets 0.12 (above 0.05); Distress: liabilities 117% of assets and operating cash flow negative,accruals (loss-making),,0.119,,,1.174,High (above 0.7),reported,3.4,-16.2,-17.5,11.5,13.4
+5,DVLT,Datavault AI Inc.,2023,1,0,0,0,1,Distress: liabilities 202% of assets and operating cash flow negative,accruals (loss-making),,-0.808,,,2.018,High (above 0.7),reported,2.1,-18.7,-14.8,4.8,9.7
+5,DVLT,Datavault AI Inc.,2024,0,0,0,0,0,,accruals (loss-making),,-0.337,,,0.148,Normal,reported,2.7,-51.4,-17.5,100.6,14.9
+5,DVLT,Datavault AI Inc.,2025,0,0,0,0,0,,accruals (loss-making),,-0.202,,,0.134,Normal,reported,39.1,-79.0,-23.6,274.7,36.7
+6,AIP,"Arteris, Inc.",2021,0,0,0,0,0,,accruals (loss-making),,-0.187,,,0.561,Normal,reported,37.9,-23.4,-0.8,120.4,67.5
+6,AIP,"Arteris, Inc.",2022,0,0,0,0,0,,accruals (loss-making),,-0.179,-0.816,,0.675,Normal,reported,50.4,-27.4,-6.8,115.5,78.0
+6,AIP,"Arteris, Inc.",2023,2,0,1,0,1,Receivables grew 62 points faster than revenue; Distress: liabilities 85% of assets and operating cash flow negative,accruals (loss-making),,-0.206,0.615,,0.853,High (above 0.7),reported,53.7,-36.9,-15.7,102.8,87.7
+6,AIP,"Arteris, Inc.",2024,2,0,1,0,1,Receivables grew 64 points faster than revenue; Distress: liabilities 101% of assets and operating cash flow negative,accruals (loss-making),,-0.31,0.641,,1.011,High (above 0.7),reported,57.7,-33.6,-0.7,106.1,107.3
+6,AIP,"Arteris, Inc.",2025,0,0,0,0,0,,accruals (loss-making),,-0.361,-0.292,,1.127,High (above 0.7),reported,70.6,-34.7,6.7,115.0,129.7
+7,CRDO,Credo Technology Group Holding Ltd,2021,1,1,0,0,0,Cash burn exceeds loss: accruals/assets 0.10 (above 0.05),accruals (loss-making),,0.096,,,0.083,Normal,reported,58.7,-27.5,-42.4,155.5,13.0
+7,CRDO,Credo Technology Group Holding Ltd,2022,2,0,1,1,0,Receivables grew 35 points faster than revenue; Inventory grew 203 points faster than revenue,accruals (loss-making),,0.023,0.35,2.034,0.111,Normal,reported,106.5,-22.2,-30.8,375.7,41.5
+7,CRDO,Credo Technology Group Holding Ltd,2023,0,0,0,0,0,,accruals (loss-making),,0.02,-0.052,-0.046,0.125,Normal,reported,184.2,-16.5,-24.6,397.3,49.7
+7,CRDO,Credo Technology Group Holding Ltd,2024,0,0,0,0,0,,accruals (loss-making),,-0.102,0.157,-0.485,0.103,Normal,reported,193.0,-28.4,32.7,601.9,61.7
+7,CRDO,Credo Technology Group Holding Ltd,2025,2,0,1,1,0,Receivables grew 45 points faster than revenue; Inventory grew 121 points faster than revenue,cash conversion (profitable),1.247,-0.016,0.454,1.212,0.158,Normal,reported,436.8,52.2,65.1,809.3,127.7
+7,FTCI,"FTC SOLAR, INC.",2021,1,1,0,0,0,Cash burn exceeds loss: accruals/assets 0.11 (above 0.05),accruals (loss-making),,0.108,,,0.412,Normal,reported,270.5,-106.6,-132.9,243.0,100.2
+7,FTCI,"FTC SOLAR, INC.",2022,1,0,0,1,0,Inventory grew 123 points faster than revenue,accruals (loss-making),,-0.336,0.001,1.232,0.506,Normal,reported,123.1,-99.6,-54.5,134.4,67.9
+7,FTCI,"FTC SOLAR, INC.",2023,0,0,0,0,0,,accruals (loss-making),,0.019,0.299,-0.771,0.492,Normal,reported,127.0,-50.3,-52.7,123.1,60.6
+7,FTCI,"FTC SOLAR, INC.",2024,2,0,0,1,1,Inventory grew 222 points faster than revenue; Distress: liabilities 79% of assets and operating cash flow negative,accruals (loss-making),,-0.155,0.235,2.225,0.788,High (above 0.7),reported,47.4,-48.6,-34.7,89.9,70.9
+7,FTCI,"FTC SOLAR, INC.",2025,1,0,0,0,1,Distress: liabilities 138% of assets and operating cash flow negative,accruals (loss-making),,-0.413,-0.701,-1.156,1.384,High (above 0.7),reported,99.7,-79.6,-33.4,111.8,154.8
+7,WOLF,"WOLFSPEED, INC.",2021,0,0,0,0,0,,accruals (loss-making),,-0.116,,,0.386,Normal,derived,525.6,-523.9,-125.5,3446.8,1330.3
+7,WOLF,"WOLFSPEED, INC.",2022,1,0,1,0,0,Receivables grew 48 points faster than revenue,accruals (loss-making),,-0.012,0.478,0.274,0.377,Normal,derived,572.1,-200.9,-154.2,3917.5,1478.2
+7,WOLF,"WOLFSPEED, INC.",2023,1,0,0,0,1,Distress: liabilities 75% of assets and operating cash flow negative,accruals (loss-making),,-0.028,-0.295,-0.071,0.754,High (above 0.7),derived,758.5,-329.9,-142.6,6586.7,4964.8
+7,WOLF,"WOLFSPEED, INC.",2024,2,0,0,1,1,Inventory grew 48 points faster than revenue; Distress: liabilities 89% of assets and operating cash flow negative,accruals (loss-making),,-0.017,-0.112,0.483,0.89,High (above 0.7),derived,807.2,-864.2,-725.6,7984.6,7102.5
+7,WOLF,"WOLFSPEED, INC.",2025,1,0,0,0,1,Distress: liabilities 107% of assets and operating cash flow negative,accruals (loss-making),,-0.131,0.274,0.049,1.065,High (above 0.7),reported,757.6,-1609.2,-711.7,6854.4,7301.5
+10,AXTI,AXT INC,2021,1,1,0,0,0,Cash conversion -0.23 (below 0.5),cash conversion (profitable),-0.227,0.054,,,0.157,Normal,reported,137.4,14.6,-3.3,332.4,52.2
+10,AXTI,AXT INC,2022,2,1,0,1,0,Cash conversion -0.55 (below 0.5); Inventory grew 33 points faster than revenue,cash conversion (profitable),-0.554,0.066,-0.187,0.333,0.217,Normal,reported,141.1,15.8,-8.8,370.1,80.3
+10,AXTI,AXT INC,2023,1,0,0,1,0,Inventory grew 43 points faster than revenue,accruals (loss-making),,-0.059,0.121,0.428,0.25,Normal,reported,75.8,-17.9,3.4,358.7,89.6
+10,AXTI,AXT INC,2024,0,0,0,0,0,,accruals (loss-making),,0.001,0.021,-0.327,0.249,Normal,reported,99.4,-11.6,-12.1,339.3,84.4
+10,AXTI,AXT INC,2025,0,0,0,0,0,,accruals (loss-making),,-0.02,0.158,0.071,0.229,Normal,reported,88.3,-21.3,-12.8,433.8,99.1
+10,NVTS,Navitas Semiconductor Corporation,2021,1,0,0,0,1,Distress: liabilities 78% of assets and operating cash flow negative,accruals (loss-making),,-0.375,,,0.778,High (above 0.7),reported,23.7,-152.7,-41.7,295.6,230.1
+10,NVTS,Navitas Semiconductor Corporation,2022,1,1,0,0,0,Cash conversion -0.60 (below 0.5),cash conversion (profitable),-0.602,0.278,-0.494,-0.007,0.095,Normal,reported,37.9,73.9,-44.5,425.3,40.5
+10,NVTS,Navitas Semiconductor Corporation,2023,1,0,1,0,0,Receivables grew 74 points faster than revenue,accruals (loss-making),,-0.214,0.739,-0.928,0.216,Normal,reported,79.5,-145.4,-41.4,485.5,104.9
+10,NVTS,Navitas Semiconductor Corporation,2024,0,0,0,0,0,,accruals (loss-making),,-0.066,-0.508,-0.352,0.108,Normal,reported,83.3,-84.6,-58.8,390.0,42.0
+10,NVTS,Navitas Semiconductor Corporation,2025,1,0,0,1,0,Inventory grew 31 points faster than revenue,accruals (loss-making),,-0.148,-0.292,0.307,0.114,Normal,reported,45.9,-117.0,-42.9,500.5,56.8
+12,AOSL,Alpha and Omega Semiconductor Limited,2021,0,0,0,0,0,,cash conversion (profitable),2.215,-0.077,,,0.438,Normal,reported,656.9,58.1,128.7,918.6,402.2
+12,AOSL,Alpha and Omega Semiconductor Limited,2022,2,1,1,0,0,Cash conversion 0.48 (below 0.5); Receivables grew 65 points faster than revenue,cash conversion (profitable),0.483,0.18,0.652,-0.159,0.342,Normal,reported,777.6,453.2,218.9,1298.6,444.5
+12,AOSL,Alpha and Omega Semiconductor Limited,2023,0,0,0,0,0,,cash conversion (profitable),1.656,-0.007,-0.548,0.27,0.263,Normal,reported,691.3,12.4,20.5,1199.7,315.8
+12,AOSL,Alpha and Omega Semiconductor Limited,2024,0,0,0,0,0,,accruals (loss-making),,-0.032,-0.391,0.117,0.221,Normal,reported,657.3,-11.1,25.7,1145.0,253.4
+12,AOSL,Alpha and Omega Semiconductor Limited,2025,1,0,1,0,0,Receivables grew 171 points faster than revenue,accruals (loss-making),,-0.122,1.712,-0.09,0.205,Normal,reported,696.2,-97.0,29.7,1034.3,212.0
+12,CRUS,"CIRRUS LOGIC, INC.",2021,0,0,0,0,0,,cash conversion (profitable),1.605,-0.072,,,0.241,Normal,derived,1369.2,217.3,348.9,1830.6,441.6
+12,CRUS,"CIRRUS LOGIC, INC.",2022,2,1,1,0,0,Cash conversion 0.38 (below 0.5); Receivables grew 91 points faster than revenue,cash conversion (profitable),0.382,0.095,0.909,-0.502,0.247,Normal,derived,1781.5,326.4,124.8,2123.4,523.6
+12,CRUS,"CIRRUS LOGIC, INC.",2023,1,0,0,1,0,Inventory grew 62 points faster than revenue,cash conversion (profitable),1.922,-0.079,-0.439,0.621,0.197,Normal,derived,1897.6,176.7,339.6,2064.0,405.7
+12,CRUS,"CIRRUS LOGIC, INC.",2024,0,0,0,0,0,,cash conversion (profitable),1.536,-0.066,0.137,0.031,0.186,Normal,derived,1788.9,274.6,421.7,2231.6,414.6
+12,CRUS,"CIRRUS LOGIC, INC.",2025,0,0,0,0,0,,cash conversion (profitable),1.34,-0.048,0.27,0.256,0.162,Normal,derived,1896.1,331.5,444.4,2327.1,377.6
+12,ENPH,"Enphase Energy, Inc.",2021,0,0,0,0,0,,cash conversion (profitable),2.42,-0.099,,,0.793,High (above 0.7),reported,1382.0,145.4,352.0,2079.3,1649.1
+12,ENPH,"Enphase Energy, Inc.",2022,1,0,0,1,0,Inventory grew 33 points faster than revenue,cash conversion (profitable),1.874,-0.113,-0.365,0.326,0.732,High (above 0.7),reported,2330.9,397.4,744.8,3084.3,2258.7
+12,ENPH,"Enphase Energy, Inc.",2023,1,0,0,1,0,Inventory grew 44 points faster than revenue,cash conversion (profitable),1.587,-0.076,0.029,0.444,0.709,High (above 0.7),reported,2290.8,438.9,696.8,3383.0,2399.4
+12,ENPH,"Enphase Energy, Inc.",2024,0,0,0,0,0,,cash conversion (profitable),5.004,-0.126,-0.079,0.192,0.744,High (above 0.7),reported,1330.4,102.7,513.7,3249.7,2416.7
+12,ENPH,"Enphase Energy, Inc.",2025,1,0,0,1,0,Inventory grew 64 points faster than revenue,cash conversion (profitable),0.793,0.01,-0.08,0.639,0.69,Normal,reported,1473.0,172.1,136.5,3509.8,2422.8
+12,KOPN,KOPIN CORPORATION,2021,0,0,0,0,0,,accruals (loss-making),,-0.043,,,0.371,Normal,reported,45.7,-13.4,-10.7,63.0,23.4
+12,KOPN,KOPIN CORPORATION,2022,0,0,0,0,0,,accruals (loss-making),,-0.037,-0.498,-0.062,0.452,Normal,reported,47.4,-19.3,-17.7,43.8,19.8
+12,KOPN,KOPIN CORPORATION,2023,2,0,1,1,0,Receivables grew 63 points faster than revenue; Inventory grew 33 points faster than revenue,accruals (loss-making),,-0.091,0.631,0.331,0.402,Normal,reported,40.4,-19.7,-15.3,49.3,19.8
+12,KOPN,KOPIN CORPORATION,2024,0,0,0,0,0,,accruals (loss-making),,-0.419,-0.024,-0.439,0.671,Normal,reported,50.3,-43.9,-14.2,70.8,47.5
+12,KOPN,KOPIN CORPORATION,2025,1,1,0,0,0,Cash conversion -5.96 (below 0.5),cash conversion (profitable),-5.961,0.167,0.124,0.116,0.339,Normal,reported,39.3,2.6,-15.5,108.4,36.7
+12,POWI,"POWER INTEGRATIONS, INC.",2021,0,0,0,0,0,,cash conversion (profitable),1.404,-0.066,,,0.101,Normal,reported,703.3,164.4,230.9,1014.5,102.5
+12,POWI,"POWER INTEGRATIONS, INC.",2022,1,0,0,1,0,Inventory grew 44 points faster than revenue,cash conversion (profitable),1.26,-0.053,-0.422,0.438,0.101,Normal,reported,651.1,170.9,215.3,840.1,84.9
+12,POWI,"POWER INTEGRATIONS, INC.",2023,1,0,0,1,0,Inventory grew 52 points faster than revenue,cash conversion (profitable),1.18,-0.012,0.022,0.522,0.082,Normal,reported,444.5,55.7,65.8,819.9,67.6
+12,POWI,"POWER INTEGRATIONS, INC.",2024,1,0,1,0,0,Receivables grew 91 points faster than revenue,cash conversion (profitable),2.518,-0.059,0.909,0.073,0.095,Normal,reported,419.0,32.2,81.2,828.8,79.1
+12,POWI,"POWER INTEGRATIONS, INC.",2025,0,0,0,0,0,,cash conversion (profitable),5.048,-0.116,-0.387,-0.051,0.129,Normal,reported,443.5,22.1,111.5,772.2,99.4
+12,SITM,SiTime Corporation,2021,0,0,0,0,0,,cash conversion (profitable),1.83,-0.04,,,0.067,Normal,reported,218.8,32.3,59.1,678.2,45.7
+12,SITM,SiTime Corporation,2022,1,0,0,1,0,Inventory grew 114 points faster than revenue,cash conversion (profitable),1.709,-0.022,-0.222,1.144,0.056,Normal,reported,283.6,23.3,39.8,750.6,42.1
+12,SITM,SiTime Corporation,2023,1,0,0,1,0,Inventory grew 63 points faster than revenue,accruals (loss-making),,-0.093,0.023,0.629,0.256,Normal,reported,144.0,-80.5,8.1,951.7,243.6
+12,SITM,SiTime Corporation,2024,1,0,1,0,0,Receivables grew 34 points faster than revenue,accruals (loss-making),,-0.132,0.34,-0.237,0.209,Normal,reported,202.7,-93.6,23.2,885.0,185.2
+12,SITM,SiTime Corporation,2025,0,0,0,0,0,,accruals (loss-making),,-0.1,-0.433,-0.549,0.107,Normal,reported,326.7,-42.9,87.2,1294.7,138.5
+18,SODI,"Solitron Devices, Inc.",2021,0,0,0,0,0,,cash conversion (profitable),1.212,-0.032,,,0.238,Normal,reported,10.5,1.4,1.7,9.1,2.2
+18,SODI,"Solitron Devices, Inc.",2022,0,0,0,0,0,,cash conversion (profitable),0.95,0.012,0.052,-1.165,0.273,Normal,reported,12.3,3.5,3.3,14.4,3.9
+18,SODI,"Solitron Devices, Inc.",2023,1,0,0,1,0,Inventory grew 55 points faster than revenue,cash conversion (profitable),1.165,-0.009,-0.029,0.547,0.254,Normal,reported,6.4,0.8,1.0,15.1,3.8
+18,SODI,"Solitron Devices, Inc.",2024,1,1,0,0,0,Cash conversion 0.33 (below 0.5),cash conversion (profitable),0.33,0.157,,,0.31,Normal,reported,12.8,5.8,1.9,24.7,7.7
+18,SODI,"Solitron Devices, Inc.",2025,0,0,0,0,0,,cash conversion (profitable),2.942,-0.065,,,0.268,Normal,reported,,0.8,2.4,24.4,6.6
+19,LPTH,LIGHTPATH TECHNOLOGIES INC,2021,0,0,0,0,0,,accruals (loss-making),,-0.145,,,0.385,Normal,reported,38.5,-3.2,4.7,54.6,21.0
+19,LPTH,LIGHTPATH TECHNOLOGIES INC,2022,0,0,0,0,0,,accruals (loss-making),,-0.099,,-0.118,0.414,Normal,reported,35.6,-3.5,1.5,50.7,21.0
+19,LPTH,LIGHTPATH TECHNOLOGIES INC,2023,0,0,0,0,0,,accruals (loss-making),,-0.023,,0.135,0.328,Normal,reported,32.9,-4.0,-2.8,53.5,17.6
+19,LPTH,LIGHTPATH TECHNOLOGIES INC,2024,0,0,0,0,0,,accruals (loss-making),,-0.177,-0.22,-0.079,0.372,Normal,reported,31.7,-8.0,0.5,48.1,17.9
+19,LPTH,LIGHTPATH TECHNOLOGIES INC,2025,2,0,1,1,0,Receivables grew 75 points faster than revenue; Inventory grew 79 points faster than revenue,accruals (loss-making),,-0.08,0.746,0.79,0.388,Normal,reported,37.2,-14.9,-8.3,81.5,31.6
+19,PXLW,"PIXELWORKS, INC",2021,0,0,0,0,0,,accruals (loss-making),,-0.1,,,0.333,Normal,reported,55.1,-19.8,-9.2,106.6,35.5
+19,PXLW,"PIXELWORKS, INC",2022,0,0,0,0,0,,accruals (loss-making),,-0.031,-0.119,-0.075,0.294,Normal,reported,70.1,-16.0,-12.8,102.3,30.1
+19,PXLW,"PIXELWORKS, INC",2023,1,0,0,1,0,Inventory grew 140 points faster than revenue,accruals (loss-making),,-0.077,0.152,1.404,0.323,Normal,reported,59.7,-26.2,-18.8,96.0,31.0
+19,PXLW,"PIXELWORKS, INC",2024,1,0,0,1,0,Inventory grew 34 points faster than revenue,accruals (loss-making),,-0.139,-0.148,0.337,0.378,Normal,reported,43.2,-28.7,-19.8,64.1,24.2
+19,PXLW,"PIXELWORKS, INC",2025,0,0,0,0,0,,accruals (loss-making),,-0.037,,,0.407,Normal,reported,0.7,-22.5,-20.6,51.3,20.9
+21,AAOI,"APPLIED OPTOELECTRONICS, INC.",2021,0,0,0,0,0,,accruals (loss-making),,-0.094,,,0.44,Normal,reported,211.6,-54.2,-11.6,454.5,199.9
+21,AAOI,"APPLIED OPTOELECTRONICS, INC.",2022,0,0,0,0,0,,accruals (loss-making),,-0.128,0.223,-0.192,0.548,Normal,reported,222.8,-66.4,-14.0,408.3,223.6
+21,AAOI,"APPLIED OPTOELECTRONICS, INC.",2023,0,0,0,0,0,,accruals (loss-making),,-0.124,-0.191,-0.175,0.448,Normal,reported,217.6,-56.0,-7.9,389.2,174.3
+21,AAOI,"APPLIED OPTOELECTRONICS, INC.",2024,1,0,1,0,0,Receivables grew 128 points faster than revenue,accruals (loss-making),,-0.214,1.284,0.234,0.581,Normal,reported,249.4,-186.7,-69.5,547.0,317.9
+21,AAOI,"APPLIED OPTOELECTRONICS, INC.",2025,1,1,0,0,0,Cash burn exceeds loss: accruals/assets 0.12 (above 0.05),accruals (loss-making),,0.117,0.265,0.25,0.372,Normal,reported,455.7,-38.2,-174.4,1168.4,434.5
+21,FSLR,"First Solar, Inc.",2021,0,0,0,0,0,,cash conversion (profitable),0.507,0.031,,,0.196,Normal,reported,2923.4,468.7,237.6,7413.7,1454.2
+21,FSLR,"First Solar, Inc.",2022,0,0,0,0,0,,accruals (loss-making),,-0.111,-0.141,0.037,0.293,Normal,reported,2619.3,-44.2,873.4,8251.2,2415.2
+21,FSLR,"First Solar, Inc.",2023,1,0,1,0,0,Receivables grew 77 points faster than revenue,cash conversion (profitable),0.725,0.022,0.77,0.053,0.355,Normal,reported,3318.6,830.8,602.3,10365.1,3677.7
+21,FSLR,"First Solar, Inc.",2024,1,0,1,0,0,Receivables grew 64 points faster than revenue,cash conversion (profitable),0.943,0.006,0.641,0.055,0.342,Normal,reported,4206.3,1292.0,1218.0,12124.4,4146.8
+21,FSLR,"First Solar, Inc.",2025,0,0,0,0,0,,cash conversion (profitable),1.346,-0.04,-0.215,-0.561,0.284,Normal,reported,5219.4,1528.2,2057.1,13321.3,3783.3
+21,GSIT,GSI TECHNOLOGY INC,2021,0,0,0,0,0,,accruals (loss-making),,-0.071,,,0.137,Normal,reported,27.7,-21.5,-15.3,87.6,12.0
+21,GSIT,GSI TECHNOLOGY INC,2022,0,0,0,0,0,,accruals (loss-making),,-0.033,0.029,-0.132,0.157,Normal,reported,33.4,-16.4,-13.8,76.4,12.0
+21,GSIT,GSI TECHNOLOGY INC,2023,1,0,0,1,0,Inventory grew 49 points faster than revenue,accruals (loss-making),,0.014,-0.121,0.489,0.142,Normal,reported,29.7,-16.0,-16.8,59.9,8.5
+21,GSIT,GSI TECHNOLOGY INC,2024,0,0,0,0,0,,accruals (loss-making),,-0.064,0.165,0.043,0.153,Normal,reported,21.8,-20.1,-17.4,42.5,6.5
+21,GSIT,GSI TECHNOLOGY INC,2025,1,1,0,0,0,Cash burn exceeds loss: accruals/assets 0.05 (above 0.05),accruals (loss-making),,0.054,0.074,-0.161,0.348,Normal,reported,20.5,-10.6,-13.0,43.3,15.1
+21,ICHR,"ICHOR HOLDINGS, LTD.",2021,1,1,0,0,0,Cash conversion 0.22 (below 0.5),cash conversion (profitable),0.215,0.054,,,0.51,Normal,reported,1096.9,70.9,15.3,1020.9,520.2
+21,ICHR,"ICHOR HOLDINGS, LTD.",2022,1,1,0,0,0,Cash conversion 0.43 (below 0.5),cash conversion (profitable),0.432,0.038,-0.214,0.034,0.458,Normal,reported,1280.1,72.8,31.5,1083.7,496.2
+21,ICHR,"ICHOR HOLDINGS, LTD.",2023,0,0,0,0,0,,accruals (loss-making),,-0.107,-0.144,0.233,0.398,Normal,reported,811.1,-43.0,57.6,938.5,373.8
+21,ICHR,"ICHOR HOLDINGS, LTD.",2024,0,0,0,0,0,,accruals (loss-making),,-0.049,0.251,-0.03,0.299,Normal,reported,849.0,-20.8,27.9,995.6,297.2
+21,ICHR,"ICHOR HOLDINGS, LTD.",2025,0,0,0,0,0,,accruals (loss-making),,-0.088,-0.302,-0.189,0.296,Normal,reported,947.7,-52.8,29.9,942.9,279.0
+21,MCHP,MICROCHIP TECHNOLOGY INC,2021,0,0,0,0,0,,cash conversion (profitable),5.485,-0.095,,,0.676,Normal,derived,5438.4,349.4,1916.5,16478.8,11141.7
+21,MCHP,MICROCHIP TECHNOLOGY INC,2022,0,0,0,0,0,,cash conversion (profitable),2.211,-0.096,-0.179,0.031,0.636,Normal,derived,6820.9,1285.5,2842.7,16199.5,10304.7
+21,MCHP,MICROCHIP TECHNOLOGY INC,2023,1,0,0,1,0,Inventory grew 31 points faster than revenue,cash conversion (profitable),1.618,-0.085,-0.02,0.313,0.602,Normal,derived,8438.7,2237.7,3621.0,16370.3,9856.7
+21,MCHP,MICROCHIP TECHNOLOGY INC,2024,0,0,0,0,0,,cash conversion (profitable),1.517,-0.062,-0.028,0.089,0.581,Normal,derived,7634.4,1906.9,2892.7,15873.2,9215.4
+21,MCHP,MICROCHIP TECHNOLOGY INC,2025,1,0,0,1,0,Inventory grew 41 points faster than revenue,accruals (loss-making),,-0.058,0.026,0.406,0.54,Normal,derived,4401.6,-0.5,898.1,15374.6,8296.3
+21,MTSI,"MACOM Technology Solutions Holdings, Inc.",2021,0,0,0,0,0,,cash conversion (profitable),3.908,-0.097,,,0.584,Normal,reported,606.9,38.0,148.4,1134.1,662.4
+21,MTSI,"MACOM Technology Solutions Holdings, Inc.",2022,1,1,0,0,0,Cash conversion 0.40 (below 0.5),cash conversion (profitable),0.402,0.167,0.088,0.278,0.464,Normal,reported,675.2,440.0,177.0,1571.8,729.1
+21,MTSI,"MACOM Technology Solutions Holdings, Inc.",2023,0,0,0,0,0,,cash conversion (profitable),1.823,-0.049,-0.062,0.225,0.39,Normal,reported,648.4,91.6,166.9,1553.2,605.6
+21,MTSI,"MACOM Technology Solutions Holdings, Inc.",2024,1,0,0,1,0,Inventory grew 30 points faster than revenue,cash conversion (profitable),2.116,-0.049,0.033,0.302,0.358,Normal,reported,729.6,76.9,162.6,1755.6,629.3
+21,MTSI,"MACOM Technology Solutions Holdings, Inc.",2025,0,0,0,0,0,,accruals (loss-making),,-0.138,0.081,-0.103,0.369,Normal,reported,967.3,-54.2,235.4,2103.4,776.3
+21,MXL,"MaxLinear, Inc.",2021,0,0,0,0,0,,cash conversion (profitable),4.009,-0.12,,,0.534,Normal,reported,892.4,42.0,168.2,1050.4,561.2
+21,MXL,"MaxLinear, Inc.",2022,0,0,0,0,0,,cash conversion (profitable),3.109,-0.223,0.173,-0.036,0.427,Normal,reported,1120.3,125.0,388.7,1180.0,503.6
+21,MXL,"MaxLinear, Inc.",2023,1,0,1,0,0,Receivables grew 38 points faster than revenue,accruals (loss-making),,-0.108,0.379,0.003,0.365,Normal,reported,693.3,-73.1,43.4,1080.3,394.0
+21,MXL,"MaxLinear, Inc.",2024,1,0,0,1,0,Inventory grew 38 points faster than revenue,accruals (loss-making),,-0.231,-0.019,0.384,0.403,Normal,reported,360.5,-245.2,-45.3,864.6,348.4
+21,MXL,"MaxLinear, Inc.",2025,0,0,0,0,0,,accruals (loss-making),,-0.196,-0.757,-0.433,0.433,Normal,reported,467.6,-136.7,19.6,796.4,344.5
+21,ON,ON SEMICONDUCTOR CORP,2021,0,0,0,0,0,,cash conversion (profitable),1.765,-0.08,,,0.522,Normal,reported,6739.8,1009.6,1782.0,9626.0,5021.6
+21,ON,ON SEMICONDUCTOR CORP,2022,0,0,0,0,0,,cash conversion (profitable),1.384,-0.061,-0.195,-0.063,0.482,Normal,reported,8326.2,1902.2,2633.1,11978.5,5771.5
+21,ON,ON SEMICONDUCTOR CORP,2023,1,0,0,1,0,Inventory grew 31 points faster than revenue,cash conversion (profitable),0.906,0.016,0.119,0.315,0.41,Normal,reported,8253.0,2183.7,1977.5,13215.2,5414.6
+21,ON,ON SEMICONDUCTOR CORP,2024,1,0,1,0,0,Receivables grew 38 points faster than revenue,cash conversion (profitable),1.212,-0.024,0.382,0.204,0.374,Normal,reported,7082.3,1572.8,1906.4,14089.8,5275.3
+21,ON,ON SEMICONDUCTOR CORP,2025,0,0,0,0,0,,cash conversion (profitable),14.544,-0.131,-0.064,0.041,0.386,Normal,reported,5995.4,121.0,1759.8,12524.1,4832.2
+21,PENG,"PENGUIN SOLUTIONS, INC.",2021,0,0,0,0,0,,cash conversion (profitable),7.196,-0.098,,,0.763,High (above 0.7),reported,1055.5,21.3,153.4,1344.8,1025.9
+21,PENG,"PENGUIN SOLUTIONS, INC.",2022,0,0,0,0,0,,cash conversion (profitable),1.577,-0.024,-0.19,-0.597,0.759,High (above 0.7),reported,1395.9,66.6,104.9,1572.1,1193.5
+21,PENG,"PENGUIN SOLUTIONS, INC.",2023,0,0,0,0,0,,accruals (loss-making),,-0.194,-0.415,-0.369,0.848,High (above 0.7),reported,1441.2,-187.5,104.4,1506.0,1276.7
+21,PENG,"PENGUIN SOLUTIONS, INC.",2024,1,0,1,0,0,Receivables grew 34 points faster than revenue,accruals (loss-making),,-0.088,0.336,0.052,0.729,High (above 0.7),reported,1170.8,-52.5,77.2,1474.5,1075.3
+21,PENG,"PENGUIN SOLUTIONS, INC.",2025,1,0,0,1,0,Inventory grew 52 points faster than revenue,cash conversion (profitable),4.296,-0.052,0.054,0.518,0.624,Normal,reported,1368.8,25.4,109.1,1617.2,1009.0
+30,TECHPOINT,"Techpoint, Inc.",2021,0,0,0,0,0,,cash conversion (profitable),0.824,0.049,,,0.163,Normal,reported,64.7,17.3,14.2,61.9,10.1
+30,TECHPOINT,"Techpoint, Inc.",2022,0,0,0,0,0,,cash conversion (profitable),1.111,-0.027,,0.008,0.149,Normal,reported,65.1,17.7,19.6,72.9,10.9
+30,TECHPOINT,"Techpoint, Inc.",2023,0,0,0,0,0,,cash conversion (profitable),1.22,-0.047,,-0.314,0.137,Normal,reported,65.6,17.8,21.7,83.8,11.5
+30,TECHPOINT,"Techpoint, Inc.",2024,1,0,0,1,0,Inventory grew 42 points faster than revenue,cash conversion (profitable),0.765,0.047,,0.421,0.125,Normal,reported,70.6,19.2,14.7,95.6,11.9
+31,PRSO,Peraso Inc.,2021,0,0,0,0,0,,accruals (loss-making),,0.023,,,0.123,Normal,reported,5.7,-10.9,-12.0,48.0,5.9
+31,PRSO,Peraso Inc.,2022,0,0,0,0,0,,accruals (loss-making),,-0.728,,,0.321,Normal,reported,14.9,-32.4,-16.0,22.5,7.2
+31,PRSO,Peraso Inc.,2023,0,0,0,0,0,,accruals (loss-making),,-1.13,-0.699,-0.437,0.619,Normal,reported,13.7,-16.8,-4.7,10.7,6.6
+31,PRSO,Peraso Inc.,2024,0,0,0,0,0,,accruals (loss-making),,-0.853,,-0.262,0.519,Normal,reported,14.6,-10.7,-4.6,7.2,3.7
+31,PRSO,Peraso Inc.,2025,1,1,0,0,0,Cash burn exceeds loss: accruals/assets 0.14 (above 0.05),accruals (loss-making),,0.141,,,0.237,Normal,reported,,-4.8,-5.6,6.1,1.4
+32,NVEC,NVE CORPORATION,2021,0,0,0,0,0,,cash conversion (profitable),1.143,-0.023,,,0.022,Normal,reported,,11.7,13.4,72.5,1.6
+32,NVEC,NVE CORPORATION,2022,0,0,0,0,0,,cash conversion (profitable),0.862,0.03,,,0.043,Normal,reported,27.0,14.5,12.5,67.5,2.9
+32,NVEC,NVE CORPORATION,2023,0,0,0,0,0,,cash conversion (profitable),0.841,0.052,-0.031,-0.156,0.031,Normal,reported,38.3,22.7,19.1,69.3,2.2
+32,NVEC,NVE CORPORATION,2024,1,0,0,1,0,Inventory grew 34 points faster than revenue,cash conversion (profitable),1.066,-0.017,-0.297,0.336,0.018,Normal,reported,29.8,17.1,18.2,66.8,1.2
+32,NVEC,NVE CORPORATION,2025,0,0,0,0,0,,cash conversion (profitable),0.95,0.012,0.273,0.172,0.031,Normal,reported,25.9,15.1,14.3,64.3,2.0
+33,AMD,ADVANCED MICRO DEVICES INC,2021,0,0,0,0,0,,cash conversion (profitable),1.114,-0.029,,,0.396,Normal,derived,16434.0,3162.0,3521.0,12419.0,4922.0
+33,AMD,ADVANCED MICRO DEVICES INC,2022,1,0,0,1,0,Inventory grew 49 points faster than revenue,cash conversion (profitable),2.701,-0.033,0.089,0.493,0.19,Normal,derived,23601.0,1320.0,3565.0,67580.0,12830.0
+33,AMD,ADVANCED MICRO DEVICES INC,2023,0,0,0,0,0,,cash conversion (profitable),1.952,-0.012,0.087,0.193,0.177,Normal,derived,22680.0,854.0,1667.0,67885.0,11993.0
+33,AMD,ADVANCED MICRO DEVICES INC,2024,0,0,0,0,0,,cash conversion (profitable),1.853,-0.02,0.295,0.181,0.168,Normal,derived,25785.0,1641.0,3041.0,69226.0,11658.0
+33,AMD,ADVANCED MICRO DEVICES INC,2025,0,0,0,0,0,,cash conversion (profitable),1.778,-0.044,-0.324,0.038,0.181,Normal,derived,34639.0,4335.0,7709.0,76926.0,13927.0
+33,AMKR,"AMKOR TECHNOLOGY, INC.",2021,0,0,0,0,0,,cash conversion (profitable),1.744,-0.079,,,0.508,Normal,reported,6138.3,643.0,1121.3,6038.6,3066.0
+33,AMKR,"AMKOR TECHNOLOGY, INC.",2022,0,0,0,0,0,,cash conversion (profitable),1.435,-0.049,-0.071,0.143,0.458,Normal,reported,7091.6,765.8,1098.8,6821.8,3122.1
+33,AMKR,"AMKOR TECHNOLOGY, INC.",2023,0,0,0,0,0,,cash conversion (profitable),3.53,-0.134,-0.075,-0.293,0.41,Normal,reported,6503.1,359.8,1270.0,6771.1,2776.1
+33,AMKR,"AMKOR TECHNOLOGY, INC.",2024,0,0,0,0,0,,cash conversion (profitable),3.076,-0.106,-0.054,-0.181,0.398,Normal,reported,6317.7,354.0,1088.9,6944.3,2761.2
+33,AMKR,"AMKOR TECHNOLOGY, INC.",2025,1,0,0,1,0,Inventory grew 35 points faster than revenue,cash conversion (profitable),2.93,-0.089,0.222,0.346,0.446,Normal,reported,6708.0,373.9,1095.6,8136.3,3630.0
+33,AVGO,Broadcom Inc.,2021,0,0,0,0,0,,cash conversion (profitable),2.043,-0.093,,,0.669,Normal,reported,27450.0,6736.0,13764.0,75570.0,50581.0
+33,AVGO,Broadcom Inc.,2022,0,0,0,0,0,,cash conversion (profitable),1.456,-0.072,0.219,0.275,0.69,Normal,reported,33203.0,11495.0,16736.0,73249.0,50540.0
+33,AVGO,Broadcom Inc.,2023,0,0,0,0,0,,cash conversion (profitable),1.284,-0.055,-0.013,-0.093,0.671,Normal,reported,35819.0,14082.0,18085.0,72861.0,48873.0
+33,AVGO,Broadcom Inc.,2024,0,0,0,0,0,,cash conversion (profitable),3.386,-0.085,-0.04,-0.513,0.591,Normal,reported,51574.0,5895.0,19962.0,165645.0,97967.0
+33,AVGO,Broadcom Inc.,2025,1,0,1,0,0,Receivables grew 38 points faster than revenue,cash conversion (profitable),1.191,-0.026,0.379,0.051,0.525,Normal,reported,63887.0,23126.0,27537.0,171092.0,89800.0
+33,DIOD,DIODES INC /DEL/,2021,0,0,0,0,0,,cash conversion (profitable),1.48,-0.05,,,0.406,Normal,reported,1805.2,228.8,338.5,2194.5,891.8
+33,DIOD,DIODES INC /DEL/,2022,0,0,0,0,0,,cash conversion (profitable),1.185,-0.027,-0.078,-0.075,0.308,Normal,reported,2000.6,331.3,392.5,2288.3,705.4
+33,DIOD,DIODES INC /DEL/,2023,0,0,0,0,0,,cash conversion (profitable),1.237,-0.023,0.177,0.251,0.236,Normal,reported,1661.7,227.2,280.9,2367.7,558.0
+33,DIOD,DIODES INC /DEL/,2024,1,0,0,1,0,Inventory grew 43 points faster than revenue,cash conversion (profitable),2.713,-0.032,0.086,0.43,0.217,Normal,reported,1311.1,44.0,119.4,2386.3,517.3
+33,DIOD,DIODES INC /DEL/,2025,0,0,0,0,0,,cash conversion (profitable),3.258,-0.061,-0.187,-0.138,0.208,Normal,reported,1482.1,66.1,215.5,2448.1,509.7
+33,INTC,Intel Corporation,2021,0,0,0,0,0,,cash conversion (profitable),1.483,-0.057,,,0.434,Normal,derived,79024.0,19868.0,29456.0,168406.0,73015.0
+33,INTC,Intel Corporation,2022,1,0,0,1,0,Inventory grew 43 points faster than revenue,cash conversion (profitable),1.926,-0.041,-0.361,0.429,0.433,Normal,derived,63054.0,8014.0,15433.0,182103.0,78817.0
+33,INTC,Intel Corporation,2023,0,0,0,0,0,,cash conversion (profitable),6.792,-0.051,-0.037,-0.019,0.426,Normal,derived,54228.0,1689.0,11471.0,191572.0,81607.0
+33,INTC,Intel Corporation,2024,0,0,0,0,0,,accruals (loss-making),,-0.138,0.043,0.117,0.465,Normal,derived,53101.0,-18756.0,8288.0,196485.0,91453.0
+33,INTC,Intel Corporation,2025,0,0,0,0,0,,accruals (loss-making),,-0.047,0.108,-0.043,0.402,Normal,derived,52853.0,-267.0,9697.0,211429.0,85069.0
+33,MPWR,"Monolithic Power Systems, Inc.",2021,0,0,0,0,0,,cash conversion (profitable),1.322,-0.049,,,0.216,Normal,reported,1207.8,242.0,320.0,1585.8,341.8
+33,MPWR,"Monolithic Power Systems, Inc.",2022,0,0,0,0,0,,cash conversion (profitable),0.564,0.093,0.258,0.239,0.19,Normal,reported,1794.1,437.7,246.7,2058.9,390.3
+33,MPWR,"Monolithic Power Systems, Inc.",2023,0,0,0,0,0,,cash conversion (profitable),1.493,-0.087,-0.031,-0.157,0.158,Normal,reported,1821.1,427.4,638.2,2434.4,384.4
+33,MPWR,"Monolithic Power Systems, Inc.",2024,1,1,0,0,0,Cash conversion 0.50 (below 0.5),cash conversion (profitable),0.495,0.229,-0.253,-0.118,0.161,Normal,reported,2207.1,1592.1,788.4,3515.8,564.7
+33,MPWR,"Monolithic Power Systems, Inc.",2025,0,0,0,0,0,,cash conversion (profitable),1.349,-0.058,-0.019,-0.18,0.17,Normal,reported,2790.5,621.5,838.2,3705.1,631.5
+33,MRVL,"MARVELL TECHNOLOGY, INC",2021,0,0,0,0,0,,accruals (loss-making),,-0.056,,,0.29,Normal,reported,4462.4,-421.0,819.3,22108.6,6406.5
+33,MRVL,"MARVELL TECHNOLOGY, INC",2022,0,0,0,0,0,,accruals (loss-making),,-0.064,-0.19,0.157,0.306,Normal,reported,5919.6,-163.5,1288.8,22522.1,6884.9
+33,MRVL,"MARVELL TECHNOLOGY, INC",2023,0,0,0,0,0,,accruals (loss-making),,-0.109,0.01,-0.121,0.301,Normal,reported,5507.7,-933.4,1370.5,21228.5,6397.1
+33,MRVL,"MARVELL TECHNOLOGY, INC",2024,0,0,0,0,0,,accruals (loss-making),,-0.127,-0.13,0.144,0.335,Normal,reported,5767.3,-885.0,1681.2,20204.5,6777.5
+33,MRVL,"MARVELL TECHNOLOGY, INC",2025,1,0,1,0,0,Receivables grew 71 points faster than revenue,cash conversion (profitable),0.656,0.041,0.705,-0.073,0.358,Normal,reported,8194.6,2670.1,1750.5,22285.3,7976.9
+33,MX,Magnachip Semiconductor Corporation,2021,0,0,0,0,0,,cash conversion (profitable),1.547,-0.053,,,0.224,Normal,reported,474.2,56.7,87.7,583.7,130.9
+33,MX,Magnachip Semiconductor Corporation,2022,1,0,0,1,0,Inventory grew 30 points faster than revenue,accruals (loss-making),,-0.026,-0.018,0.301,0.171,Normal,reported,337.7,-8.0,5.2,516.6,88.5
+33,MX,Magnachip Semiconductor Corporation,2023,0,0,0,0,0,,accruals (loss-making),,-0.08,0.241,0.139,0.18,Normal,reported,230.1,-36.6,-3.0,420.5,75.9
+33,MX,Magnachip Semiconductor Corporation,2024,0,0,0,0,0,,accruals (loss-making),,-0.127,0.016,0.079,0.27,Normal,reported,196.4,-54.3,-6.1,379.3,102.5
+33,MX,Magnachip Semiconductor Corporation,2025,0,0,0,0,0,,accruals (loss-making),,-0.016,0.006,0.208,0.294,Normal,reported,178.9,-29.7,-24.2,351.5,103.3
+33,SWKS,"SKYWORKS SOLUTIONS, INC.",2021,0,0,0,0,0,,cash conversion (profitable),1.183,-0.032,,,0.383,Normal,reported,5109.1,1498.3,1772.0,8590.7,3293.6
+33,SWKS,"SKYWORKS SOLUTIONS, INC.",2022,1,0,1,0,0,Receivables grew 37 points faster than revenue,cash conversion (profitable),1.117,-0.017,0.373,0.296,0.384,Normal,reported,5485.5,1275.2,1424.6,8873.8,3404.8
+33,SWKS,"SKYWORKS SOLUTIONS, INC.",2023,0,0,0,0,0,,cash conversion (profitable),1.889,-0.104,-0.08,0.054,0.278,Normal,reported,4772.4,982.8,1856.4,8426.7,2344.0
+33,SWKS,"SKYWORKS SOLUTIONS, INC.",2024,0,0,0,0,0,,cash conversion (profitable),3.062,-0.148,-0.287,-0.175,0.235,Normal,reported,4178.0,596.0,1824.7,8283.3,1946.6
+33,SWKS,"SKYWORKS SOLUTIONS, INC.",2025,0,0,0,0,0,,cash conversion (profitable),2.726,-0.104,0.197,-0.017,0.273,Normal,reported,4086.9,477.1,1300.8,7917.0,2159.9
+42,ADI,"Analog Devices, Inc.",2021,0,0,0,0,0,,cash conversion (profitable),1.967,-0.026,,,0.274,Normal,derived,7318.3,1390.4,2735.1,52322.1,14329.5
+42,ADI,"Analog Devices, Inc.",2022,0,0,0,0,0,,cash conversion (profitable),1.628,-0.034,-0.408,-0.476,0.275,Normal,derived,12014.0,2748.6,4475.4,50302.4,13837.0
+42,ADI,"Analog Devices, Inc.",2023,0,0,0,0,0,,cash conversion (profitable),1.453,-0.031,-0.208,0.149,0.271,Normal,derived,12305.5,3314.6,4817.6,48794.5,13229.4
+42,ADI,"Analog Devices, Inc.",2024,0,0,0,0,0,,cash conversion (profitable),2.356,-0.046,0.143,0.115,0.271,Normal,derived,9427.2,1635.3,3852.5,48228.3,13052.0
+42,ADI,"Analog Devices, Inc.",2025,0,0,0,0,0,,cash conversion (profitable),2.122,-0.053,-0.094,-0.025,0.295,Normal,derived,11019.7,2267.3,4812.2,47992.7,14177.0
+42,AMAT,APPLIED MATERIALS INC /DE,2021,0,0,0,0,0,,cash conversion (profitable),0.924,0.017,,,0.526,Normal,reported,23063.0,5888.0,5442.0,25825.0,13578.0
+42,AMAT,APPLIED MATERIALS INC /DE,2022,0,0,0,0,0,,cash conversion (profitable),0.827,0.042,0.107,0.259,0.544,Normal,reported,25785.0,6525.0,5399.0,26726.0,14532.0
+42,AMAT,APPLIED MATERIALS INC /DE,2023,0,0,0,0,0,,cash conversion (profitable),1.269,-0.06,-0.177,-0.063,0.468,Normal,reported,26517.0,6856.0,8700.0,30729.0,14380.0
+42,AMAT,APPLIED MATERIALS INC /DE,2024,0,0,0,0,0,,cash conversion (profitable),1.209,-0.044,-0.011,-0.078,0.448,Normal,reported,27176.0,7177.0,8677.0,34409.0,15408.0
+42,AMAT,APPLIED MATERIALS INC /DE,2025,0,0,0,0,0,,cash conversion (profitable),1.137,-0.026,-0.053,0.047,0.438,Normal,reported,28368.0,6998.0,7958.0,36299.0,15884.0
+42,AMBA,"AMBARELLA, INC.",2021,0,0,0,0,0,,accruals (loss-making),,-0.099,,,0.168,Normal,reported,331.9,-26.4,38.8,657.5,110.4
+42,AMBA,"AMBARELLA, INC.",2022,0,0,0,0,0,,accruals (loss-making),,-0.154,0.156,-0.122,0.147,Normal,reported,337.6,-65.4,44.1,710.2,104.1
+42,AMBA,"AMBARELLA, INC.",2023,0,0,0,0,0,,accruals (loss-making),,-0.287,-0.191,0.047,0.149,Normal,reported,226.5,-169.4,19.0,657.7,97.8
+42,AMBA,"AMBARELLA, INC.",2024,0,0,0,0,0,,accruals (loss-making),,-0.219,-0.065,-0.072,0.185,Normal,reported,284.9,-117.1,33.8,689.0,127.6
+42,AMBA,"AMBARELLA, INC.",2025,0,0,0,0,0,,accruals (loss-making),,-0.187,-0.055,0.146,0.255,Normal,reported,390.7,-75.9,73.5,798.6,203.8
+42,FORM,FORMFACTOR INC,2021,0,0,0,0,0,,cash conversion (profitable),1.661,-0.054,,,0.201,Normal,reported,769.7,83.9,139.4,1020.5,204.7
+42,FORM,FORMFACTOR INC,2022,0,0,0,0,0,,cash conversion (profitable),2.597,-0.08,-0.209,0.132,0.198,Normal,reported,747.9,50.7,131.8,1008.2,199.9
+42,FORM,FORMFACTOR INC,2023,0,0,0,0,0,,cash conversion (profitable),0.784,0.016,0.281,0.02,0.179,Normal,reported,663.1,82.4,64.6,1106.8,198.0
+42,FORM,FORMFACTOR INC,2024,0,0,0,0,0,,cash conversion (profitable),1.688,-0.042,-0.139,-0.241,0.173,Normal,reported,763.6,69.6,117.5,1146.2,198.4
+42,FORM,FORMFACTOR INC,2025,0,0,0,0,0,,cash conversion (profitable),2.123,-0.05,0.175,0.063,0.154,Normal,reported,785.0,54.4,115.4,1224.4,189.0
+42,IPGP,IPG PHOTONICS CORP,2021,0,0,0,0,0,,cash conversion (profitable),1.4,-0.035,,,0.134,Normal,reported,1460.9,278.4,389.7,3170.5,423.3
+42,IPGP,IPG PHOTONICS CORP,2022,0,0,0,0,0,,cash conversion (profitable),1.935,-0.037,-0.172,0.127,0.13,Normal,reported,1429.5,109.9,212.6,2743.3,357.9
+42,IPGP,IPG PHOTONICS CORP,2023,0,0,0,0,0,,cash conversion (profitable),1.352,-0.029,0.136,-0.01,0.105,Normal,reported,1287.4,218.9,296.0,2698.9,283.5
+42,IPGP,IPG PHOTONICS CORP,2024,0,0,0,0,0,,accruals (loss-making),,-0.188,0.022,-0.132,0.116,Normal,reported,977.1,-181.5,247.9,2289.3,264.8
+42,IPGP,IPG PHOTONICS CORP,2025,0,0,0,0,0,,cash conversion (profitable),2.423,-0.018,0.035,0.073,0.122,Normal,reported,1003.8,31.1,75.3,2424.3,296.2
+42,LASR,"NLIGHT, INC.",2021,0,0,0,0,0,,accruals (loss-making),,-0.059,,,0.191,Normal,reported,270.1,-29.7,-7.4,373.6,71.5
+42,LASR,"NLIGHT, INC.",2022,0,0,0,0,0,,accruals (loss-making),,-0.122,0.016,0.021,0.177,Normal,reported,242.1,-54.6,-14.5,329.2,58.4
+42,LASR,"NLIGHT, INC.",2023,0,0,0,0,0,,accruals (loss-making),,-0.169,0.177,-0.096,0.171,Normal,reported,209.9,-41.7,10.1,306.8,52.4
+42,LASR,"NLIGHT, INC.",2024,0,0,0,0,0,,accruals (loss-making),,-0.216,-0.064,-0.164,0.199,Normal,reported,198.5,-60.8,-2.4,270.2,53.8
+42,LASR,"NLIGHT, INC.",2025,0,0,0,0,0,,accruals (loss-making),,-0.142,0.141,-0.203,0.281,Normal,reported,261.3,-23.5,21.3,315.2,88.5
+42,PLAB,"PHOTRONICS, INC.",2021,0,0,0,0,0,,cash conversion (profitable),2.719,-0.074,,,0.227,Normal,reported,663.8,55.4,150.8,1294.2,293.6
+42,PLAB,"PHOTRONICS, INC.",2022,0,0,0,0,0,,cash conversion (profitable),2.317,-0.119,-0.106,-0.324,0.193,Normal,reported,824.5,118.8,275.2,1315.8,253.7
+42,PLAB,"PHOTRONICS, INC.",2023,0,0,0,0,0,,cash conversion (profitable),2.408,-0.116,-0.098,-0.097,0.164,Normal,reported,892.1,125.5,302.2,1526.2,250.6
+42,PLAB,"PHOTRONICS, INC.",2024,0,0,0,0,0,,cash conversion (profitable),2.001,-0.076,0.058,0.16,0.135,Normal,reported,866.9,130.7,261.4,1712.1,231.3
+42,PLAB,"PHOTRONICS, INC.",2025,0,0,0,0,0,,cash conversion (profitable),1.817,-0.062,-0.004,0.113,0.115,Normal,reported,849.3,136.4,247.8,1804.5,207.2
+42,UCTT,"Ultra Clean Holdings, Inc.",2021,0,0,0,0,0,,cash conversion (profitable),1.771,-0.049,,,0.606,Normal,reported,2101.6,119.5,211.6,1867.7,1132.7
+42,UCTT,"Ultra Clean Holdings, Inc.",2022,0,0,0,0,0,,cash conversion (profitable),1.168,-0.003,-0.115,0.041,0.522,Normal,reported,2374.3,40.4,47.2,1960.9,1023.9
+42,UCTT,"Ultra Clean Holdings, Inc.",2023,0,0,0,0,0,,accruals (loss-making),,-0.089,-0.018,0.113,0.52,Normal,reported,1734.5,-31.1,135.9,1867.7,970.5
+42,UCTT,"Ultra Clean Holdings, Inc.",2024,0,0,0,0,0,,cash conversion (profitable),2.743,-0.022,0.124,-0.192,0.513,Normal,reported,2097.6,23.7,65.0,1919.9,984.1
+42,UCTT,"Ultra Clean Holdings, Inc.",2025,0,0,0,0,0,,accruals (loss-making),,-0.143,,,0.547,Normal,reported,,-181.2,65.6,1729.0,944.9
+42,VIAV,Viavi Solutions Inc.,2021,0,0,0,0,0,,cash conversion (profitable),3.604,-0.09,,,0.611,Normal,derived,1198.9,67.5,243.3,1961.4,1197.5
+42,VIAV,Viavi Solutions Inc.,2022,0,0,0,0,0,,cash conversion (profitable),11.49,-0.089,-0.061,0.082,0.633,Normal,derived,1292.4,15.5,178.1,1827.9,1156.2
+42,VIAV,Viavi Solutions Inc.,2023,0,0,0,0,0,,cash conversion (profitable),4.475,-0.048,0.03,0.199,0.627,Normal,derived,1106.1,25.5,114.1,1850.5,1159.7
+42,VIAV,Viavi Solutions Inc.,2024,0,0,0,0,0,,accruals (loss-making),,-0.082,0.017,-0.073,0.607,Normal,reported,1000.4,-25.8,116.4,1736.3,1054.7
+42,VIAV,Viavi Solutions Inc.,2025,0,0,0,0,0,,cash conversion (profitable),2.58,-0.028,0.141,0.138,0.609,Normal,reported,1084.3,34.8,89.8,1993.8,1213.6

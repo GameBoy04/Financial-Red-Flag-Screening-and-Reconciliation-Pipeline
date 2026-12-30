@@ -1,0 +1,4 @@
+pandas>=2.0
+numpy
+requests
+pyarrow   # optional: only for the Parquet copy of the long-form data

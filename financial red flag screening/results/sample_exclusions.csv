@@ -1,0 +1,13 @@
+ticker,revenue,net_income,operating_cf,assets,receivables,liabilities,inventory,equity,passes,reason
+IPWR,0,5,5,5,5,5,4,5,False,fewer than 4 years of: revenue (0 yrs)
+ATOM,5,5,5,5,3,5,0,5,False,fewer than 4 years of: receivables (3 yrs)
+MOBX,3,4,4,5,3,5,3,5,False,"fewer than 4 years of: revenue (3 yrs), receivables (3 yrs)"
+RMBS,0,5,5,5,5,5,5,5,False,fewer than 4 years of: revenue (0 yrs)
+OSIS,0,5,5,5,5,5,5,5,False,fewer than 4 years of: revenue (0 yrs)
+MPAD,3,3,3,3,3,3,3,3,False,"fewer than 4 years of: revenue (3 yrs), net_income (3 yrs), operating_cf (3 yrs), assets (3 yrs), receivables (3 yrs)"
+SPWR,4,5,5,5,3,5,4,5,False,fewer than 4 years of: receivables (3 yrs)
+KLIC,5,5,5,5,1,5,5,5,False,fewer than 4 years of: receivables (1 yrs)
+HYSR,0,5,5,5,0,5,0,5,False,"fewer than 4 years of: revenue (0 yrs), receivables (0 yrs)"
+SLAB,5,5,3,5,5,5,5,5,False,fewer than 4 years of: operating_cf (3 yrs)
+GCTS,3,5,5,5,3,5,3,5,False,"fewer than 4 years of: revenue (3 yrs), receivables (3 yrs)"
+NLST,0,5,5,5,5,5,5,5,False,fewer than 4 years of: revenue (0 yrs)
